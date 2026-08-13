@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>夜市導航系統 - 選擇地區</title>
+    <style>
+        body { margin:0; font-family: "Microsoft JhengHei", Arial; background:#0f172a; color:white; display:flex; flex-direction:column; align-items:center; }
+        header { background:black; width:100%; padding:20px 0; text-align:center; color:#facc15; font-size: 2rem; border-bottom: 2px solid #facc15; }
+        .container { display: flex; flex-wrap: wrap; justify-content: center; padding: 40px; gap: 20px; }
+        .night-market-card { 
+            background: #1e293b; border: 2px solid #334155; border-radius: 15px; width: 280px; 
+            padding: 20px; text-align: center; transition: 0.3s; cursor: pointer; text-decoration: none; color: white;
+        }
+        .night-market-card:hover { transform: translateY(-10px); border-color: #facc15; box-shadow: 0 10px 20px rgba(250, 204, 21, 0.2); }
+        .night-market-card h2 { color: #facc15; margin-bottom: 10px; }
+        .status { font-size: 0.8rem; background: #10b981; color: white; padding: 4px 8px; border-radius: 5px; }
+        .status.offline { background: #64748b; }
+    </style>
+</head>
+<body>
+
+<header>🌕 台灣夜市 AI 導航門戶</header>
+
+<div class="container">
+    <a href="index.html" class="night-market-card">
+        <h2>板橋 湳雅夜市</h2>
+        <p>台北地區知名老牌夜市</p>
+        <span class="status">系統上線中</span>
+    </a>
+
+    <div class="night-market-card" style="opacity: 0.6; cursor: not-allowed;">
+        <h2>士林夜市</h2>
+        <p>規劃中...</p>
+        <span class="status offline">建置中</span>
+    </div>
+
+    <div class="night-market-card" style="opacity: 0.6; cursor: not-allowed;">
+        <h2>饒河街夜市</h2>
+        <p>規劃中...</p>
+        <span class="status offline">建置中</span>
+    </div>
+</div>
+
+</body>
+</html>
